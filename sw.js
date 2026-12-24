@@ -1,6 +1,6 @@
 // Keeps the app on this computer, so it runs with the wifi off.
-const NAME = 'app-my26s49a'
-const FILES = ["./","./apple-touch-icon.png","./art/bean.webp","./art/earth.webp","./art/mask/moodeng.webp","./art/mask/popcat.webp","./art/mask/wif.webp","./art/pixel.png","./art/props.glb","./art/tiger.webp","./art/toast.webp","./art/yeti.webp","./assets/face.worker-_sZjk9-u.js","./assets/index-BXgS8oMy.css","./assets/index-C5wygE2v.js","./assets/schibsted-grotesk-latin-ext-wght-normal-hsMS0n0O.woff2","./assets/schibsted-grotesk-latin-wght-normal-Bb8VGrTG.woff2","./assets/vision_bundle-C7HGPGZX.js","./credits.html","./favicon.svg","./icon-512.png","./index.html","./logo.svg","./take.json","./voice.js"]
+const NAME = 'app-my26v8i3'
+const FILES = ["./","./apple-touch-icon.png","./art/bean.webp","./art/earth.webp","./art/mask/moodeng.webp","./art/mask/popcat.webp","./art/mask/wif.webp","./art/pixel.png","./art/props.glb","./art/tiger.webp","./art/toast.webp","./art/yeti.webp","./assets/face.worker-_sZjk9-u.js","./assets/index-BXgS8oMy.css","./assets/index-DsNaPYFC.js","./assets/schibsted-grotesk-latin-ext-wght-normal-hsMS0n0O.woff2","./assets/schibsted-grotesk-latin-wght-normal-Bb8VGrTG.woff2","./assets/vision_bundle-C7HGPGZX.js","./credits.html","./favicon.svg","./icon-512.png","./index.html","./logo.svg","./take.json","./voice.js"]
 self.addEventListener('install', (e) => e.waitUntil((async () => { const c = await caches.open(NAME); await Promise.all(FILES.map((f) => c.add(f).catch(() => {}))); await self.skipWaiting() })()))
 self.addEventListener('activate', (e) => e.waitUntil((async () => { for (const k of await caches.keys()) if (k !== NAME) await caches.delete(k); await self.clients.claim() })()))
 self.addEventListener('fetch', (e) => {
